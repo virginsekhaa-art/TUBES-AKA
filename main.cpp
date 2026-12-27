@@ -1,27 +1,3 @@
-/*
- * TUGAS BESAR ANALISIS KOMPLEKSITAS ALGORITMA
- * Studi kasus: Identifikasi kelompok wilayah terdampak banjir pada grid
- *
- * Perbandingan:
- *   1. DFS Iteratif  : menggunakan stack eksplisit (std::vector sebagai stack).
- *   2. DFS Rekursif  : menggunakan pemanggilan fungsi rekursif.
- *
- * Lingkungan:
- *   Bahasa       : C++11 atau lebih baru
- *   IDE          : Code::Blocks
- *   Compiler     : GCC / MinGW
- *
- * Seed kelompok:
- *   103042500032 + 103042500050 = 206085000082
- *
- * Representasi grid:
- *   1 = sel terdampak banjir
- *   0 = sel tidak terdampak banjir
- *
- * Konektivitas menggunakan empat arah: atas, bawah, kiri, kanan.
- * Program ini merupakan simulasi data grid, bukan prediksi banjir nyata.
- */
-
 #include <iostream>
 #include <vector>
 #include <cstdint>
